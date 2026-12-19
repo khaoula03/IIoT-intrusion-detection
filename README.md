@@ -1,5 +1,4 @@
 # Intrusion Detection in Industrial IoT Networks with Machine Learning
-**Lab environment built in VirtualBox for a course at ISIMa; the VMs were deleted afterwards, so this repository keeps the documentation.**
 
 A machine-learning detector that classifies industrial IoT network traffic as **normal** or **attack**, with a small web app to try the trained models on your own CSV files.
 
